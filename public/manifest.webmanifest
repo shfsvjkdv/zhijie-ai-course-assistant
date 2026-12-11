@@ -1,0 +1,15 @@
+{
+  "name": "知阶｜AI课程学习助手",
+  "short_name": "知阶",
+  "description": "面向《人工智能导论》的可解释知识问答、学习路径推荐与自测复习工具。",
+  "lang": "zh-CN",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f8f8",
+  "theme_color": "#0064e6",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
