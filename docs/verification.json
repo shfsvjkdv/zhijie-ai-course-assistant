@@ -1,0 +1,208 @@
+{
+  "measuredAt": "2026-12-09T12:33:48.296Z",
+  "environment": {
+    "browser": "151.0.7922.108",
+    "viewport": "1440×1000",
+    "server": "Python http.server，本地回环，无网络传输压缩",
+    "note": "单次最终生产构建测量；不代表公网性能或开放域问答能力"
+  },
+  "navigation": {
+    "domContentLoadedMs": 150.3,
+    "loadEventMs": 150.8,
+    "requestCount": 7,
+    "transferBytes": 395345,
+    "encodedBodyBytes": 395017,
+    "resources": [
+      {
+        "name": "index-Bhxt8iUB.js",
+        "durationMs": 39.1,
+        "transferBytes": 285424,
+        "encodedBodyBytes": 285124
+      },
+      {
+        "name": "index-DhI0OPDt.css",
+        "durationMs": 25.2,
+        "transferBytes": 36875,
+        "encodedBodyBytes": 36575
+      },
+      {
+        "name": "ibm-plex-sans-latin-400-normal-CDDApCn2.woff2",
+        "durationMs": 349.3,
+        "transferBytes": 22888,
+        "encodedBodyBytes": 22588
+      },
+      {
+        "name": "ibm-plex-sans-latin-500-normal-6ng42L7E.woff2",
+        "durationMs": 249.9,
+        "transferBytes": 24484,
+        "encodedBodyBytes": 24184
+      },
+      {
+        "name": "ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2",
+        "durationMs": 231.4,
+        "transferBytes": 24552,
+        "encodedBodyBytes": 24252
+      },
+      {
+        "name": "icon-192.png",
+        "durationMs": 11.4,
+        "transferBytes": 0,
+        "encodedBodyBytes": 1472
+      }
+    ]
+  },
+  "retrieval": {
+    "correct": 18,
+    "total": 18,
+    "meanLatencyMs": 0.2888888888992369,
+    "medianLatencyMs": 0.2999999998137355,
+    "p95LatencyMs": 0.39999999990686774,
+    "maxLatencyMs": 0.40000000037252903,
+    "samples": [
+      {
+        "query": "什么是人工智能和智能体？",
+        "expected": "ai-agent",
+        "actual": "ai-agent",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.39999999990686774
+      },
+      {
+        "query": "状态空间搜索中的目标测试是什么？",
+        "expected": "state-search",
+        "actual": "state-search",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.2999999998137355
+      },
+      {
+        "query": "A*搜索的启发式函数为什么不能高估？",
+        "expected": "astar",
+        "actual": "astar",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.39999999990686774
+      },
+      {
+        "query": "监督学习无监督学习强化学习有什么区别？",
+        "expected": "ml-paradigms",
+        "actual": "ml-paradigms",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.2999999998137355
+      },
+      {
+        "query": "训练集验证集测试集如何划分？",
+        "expected": "supervised-pipeline",
+        "actual": "supervised-pipeline",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.3000000002793968
+      },
+      {
+        "query": "精确率和召回率有什么区别？",
+        "expected": "evaluation",
+        "actual": "evaluation",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.39999999990686774
+      },
+      {
+        "query": "训练误差低测试误差高，过拟合怎么办？",
+        "expected": "overfitting",
+        "actual": "overfitting",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.2999999998137355
+      },
+      {
+        "query": "决策树的信息增益和熵是什么？",
+        "expected": "decision-tree",
+        "actual": "decision-tree",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.20000000018626451
+      },
+      {
+        "query": "神经网络为什么需要激活函数？",
+        "expected": "neural-network",
+        "actual": "neural-network",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.3000000002793968
+      },
+      {
+        "query": "反向传播如何利用链式法则计算梯度？",
+        "expected": "backpropagation",
+        "actual": "backpropagation",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.40000000037252903
+      },
+      {
+        "query": "卷积神经网络CNN权重共享有什么作用？",
+        "expected": "cnn",
+        "actual": "cnn",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.20000000018626451
+      },
+      {
+        "query": "BM25为什么要进行文档长度归一化？",
+        "expected": "text-vector",
+        "actual": "text-vector",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.19999999972060323
+      },
+      {
+        "query": "RAG检索增强生成如何减少幻觉？",
+        "expected": "rag",
+        "actual": "rag",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.3000000002793968
+      },
+      {
+        "query": "个性化学习路径推荐为什么考虑先修关系？",
+        "expected": "recommender",
+        "actual": "recommender",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.2999999998137355
+      },
+      {
+        "query": "AI伦理中的隐私保护和学术诚信怎么做？",
+        "expected": "ai-ethics",
+        "actual": "ai-ethics",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.20000000018626451
+      },
+      {
+        "query": "知识图谱如何表示实体关系？",
+        "expected": "knowledge-graph",
+        "actual": "knowledge-graph",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.19999999972060323
+      },
+      {
+        "query": "提示词工程和人机协同如何迭代？",
+        "expected": "human-ai",
+        "actual": "human-ai",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.2999999998137355
+      },
+      {
+        "query": "智能导师系统ITS的学习者模型是什么？",
+        "expected": "intelligent-tutoring",
+        "actual": "intelligent-tutoring",
+        "accepted": true,
+        "correct": true,
+        "latencyMs": 0.20000000018626451
+      }
+    ]
+  }
+}
